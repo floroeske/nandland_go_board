@@ -2,6 +2,10 @@
 
 Send UDP packets to the Nandland Go Board to control the LEDs.
 
+This is inspired and somewhat based on the IP blocks and examples from:
+
+https://github.com/HDLForBeginners/Toolbox/
+
 ## LAN8720
 
 The LAN8720 is a cheap 100Mbits ethernet PHY and it can be used with the Nandland Go board.
