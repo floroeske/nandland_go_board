@@ -1,0 +1,31 @@
+# nandland_go_board_eth.pcf
+
+# 25MHz oscillator (unused by eth logic but must be constrained)
+set_io i_Clk 15
+
+# LEDs
+set_io o_LED_1 56
+set_io o_LED_2 57
+set_io o_LED_3 59
+set_io o_LED_4 60
+
+# UART (debug serial on /dev/ttyUSB1)
+set_io i_UART_RX 73
+set_io o_UART_TX 74
+
+# LAN8720 RMII on PMOD header J11
+# J11 pin 1  TXEN    -> PMOD_1  ball 65
+# J11 pin 2  RXD0    -> PMOD_2  ball 64
+# J11 pin 3  REFCLK  -> PMOD_3  ball 63
+# J11 pin 4  TXD1    -> PMOD_4  ball 62
+# J11 pin 7  TXD0    -> PMOD_7  ball 78
+# J11 pin 8  RXD1    -> PMOD_8  ball 79
+# J11 pin 9  CRS_DV  -> PMOD_9  ball 80
+
+set_io ETH_TXEN    65
+set_io ETH_RXD[0]  64
+set_io ETH_REFCLK  63
+set_io ETH_TXD[1]  62
+set_io ETH_TXD[0]  78
+set_io ETH_RXD[1]  79
+set_io ETH_CRSDV   80
