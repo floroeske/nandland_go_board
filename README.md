@@ -1,4 +1,4 @@
-# Go Board Experiments
+# Nandland Go Board Experiments
 
 Experiments with the Nandland Go Board to learn about Verilog and RTL.
 
