@@ -36,6 +36,13 @@ the FPGA a manual ARP entry need to be added to the ARP table.
 sudo arp -s 192.168.1.100 e86a64e7e830
 ```
 
+## Dependencies for Debian
+
+```
+sudo apt install yosys nextpnr-ice40 fpga-icestorm net-tools
+```
+
+
 ## Compile and run
 
 ```
@@ -44,5 +51,3 @@ make program
 make arp-entry
 make blink
 ```
-
-
